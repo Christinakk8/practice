@@ -11,3 +11,18 @@ p {
 color: #666;
 line-height: 1.5;
 }
+nav {
+background: #333;
+padding: 10px;
+}
+nav a {
+color: white;
+margin-right: 15 px;
+text-decoration: none;
+}
+#contacts {
+background: #e9ecef;
+padding: 15 px;
+margin-top: 20px;
+border-radius: 5px;
+}
